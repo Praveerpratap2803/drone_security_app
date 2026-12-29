@@ -248,7 +248,9 @@ def upload_page():
         st.button("Upload another video", on_click=forget_upload)
         return
     st.write("Upload a short drone clip. You'll get its alerts, log and searchable frames, and you can ask questions about it.")
-    st.caption(f"Up to {MAX_SECONDS // 60} minutes and 50 MB. The agent looks at up to {MAX_FRAMES} frames. Frames are sent to an outside AI service, so don't upload private footage.")
+    names = {job: vision.MODELS[key]["model"].split("/")[-1] for job, key in vision.USE.items()}     # follows USE in vision.py
+    st.caption(f"Up to {MAX_SECONDS // 60} minutes and 50 MB. The agent looks at up to {MAX_FRAMES} frames. Frames are sent to an outside AI service, so don't upload private footage. "
+               f"Models: vision – {names['vision']}, summary – {names['summary']}, questions – {names['questions']}.")
     st.info("For best results, upload a clip of about 30 seconds.", icon=":material/lightbulb:")
     with st.container(border=True):                     # not a form, so that choosing "Other" shows its box at once
         clip = st.file_uploader("Drone video", type=["mp4", "mov", "avi", "mkv", "m4v"])
