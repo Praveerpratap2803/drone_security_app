@@ -1,0 +1,18 @@
+frame_id,patrol_id,ts,zone,description,image,valid_answer
+1,P1,2026-12-29 09:00:00,parking lot,An aerial view of a parking lot filled with various parked cars and a few parked vans.,frames/P1/000000.jpg,1
+2,P1,2026-12-29 09:00:01,parking lot,"An aerial view of a parking lot filled with various parked cars and vans, with no people visible.",frames/P1/000036.jpg,1
+3,P1,2026-12-29 09:00:03,parking lot,"An aerial view of a crowded parking lot filled with numerous parked cars and vans, with a single person walking near the top center.",frames/P1/000072.jpg,1
+4,P1,2026-12-29 09:00:04,parking lot,"An aerial view of a parking lot filled with various parked cars and vans, with a person walking in the lane near the top center.",frames/P1/000108.jpg,1
+5,P1,2026-12-29 09:00:06,parking lot,,frames/P1/000144.jpg,0
+6,P1,2026-12-29 09:00:07,parking lot,,frames/P1/000180.jpg,0
+7,P1,2026-12-29 09:00:09,parking lot,"An aerial view of a parking lot with numerous parked cars and vans, a moving white car in the lane, and a person walking near the top center.",frames/P1/000216.jpg,1
+8,P1,2026-12-29 09:00:10,parking lot,,frames/P1/000252.jpg,0
+9,P1,2026-12-29 09:00:12,parking lot,"An aerial view of a parking lot filled with numerous parked cars and vans, a moving white car in the lane, and a person walking near the top center.",frames/P1/000288.jpg,1
+10,P1,2026-12-29 09:00:13,parking lot,"An aerial view of a parking lot filled with numerous parked cars and vans, with a moving white car in the lane and a person walking nearby.",frames/P1/000324.jpg,1
+11,P1,2026-12-29 09:00:15,parking lot,"An aerial view of a parking lot filled with numerous parked cars, with a moving white car in the lane and a person walking nearby.",frames/P1/000360.jpg,1
+12,P1,2026-12-29 09:00:16,parking lot,"An aerial view of a parking lot filled with numerous parked cars and vans, with a moving white car in the lane and a person walking nearby.",frames/P1/000396.jpg,1
+13,P1,2026-12-29 09:00:18,parking lot,An aerial view of a crowded parking lot with numerous parked cars and a white truck driving through the lane.,frames/P1/000432.jpg,1
+14,P1,2026-12-29 09:00:22,parking lot,"An aerial view of a crowded parking lot with numerous parked cars and trucks, showing a person walking near the upper left.",frames/P1/000540.jpg,1
+15,P1,2026-12-29 09:00:24,parking lot,"An aerial view of a parking lot filled with numerous parked cars and trucks, with a white truck driving and a person walking in the lanes.",frames/P1/000576.jpg,1
+16,P1,2026-12-29 09:00:25,parking lot,"An aerial view of a crowded parking lot with multiple parked cars and trucks, showing a person walking near the middle-left area.",frames/P1/000612.jpg,1
+17,P1,2026-12-29 09:00:27,parking lot,"An aerial view of a crowded parking lot with multiple parked cars and trucks, showing a person walking near the middle-left area.",frames/P1/000648.jpg,1

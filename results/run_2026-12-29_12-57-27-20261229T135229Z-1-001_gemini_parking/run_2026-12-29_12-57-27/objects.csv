@@ -1,0 +1,119 @@
+frame_id,entity_id,type,color,details,activity,box,stayed_sec
+1,car-1,car,white,white car parked in row,parked,"[381.0, 862.0, 458.0, 915.0]",0.0
+1,car-2,car,white,white car parked in row,parked,"[480.0, 866.0, 566.0, 922.0]",0.0
+1,car-3,car,dark,dark car parked in row,parked,"[824.0, 865.0, 903.0, 915.0]",0.0
+1,car-4,car,white,white car parked in row,parked,"[831.0, 795.0, 906.0, 842.0]",0.0
+1,car-5,car,silver,silver car parked in row,parked,"[706.0, 871.0, 774.0, 919.0]",0.0
+1,car-6,car,dark,dark car parked in row,parked,"[705.0, 725.0, 782.0, 786.0]",0.0
+1,car-7,car,white,white car parked in row,parked,"[820.0, 595.0, 903.0, 648.0]",0.0
+1,car-8,car,dark,dark truck parked in row,parked,"[706.0, 590.0, 800.0, 651.0]",0.0
+1,car-9,car,dark,dark car parked in row,parked,"[814.0, 529.0, 897.0, 582.0]",0.0
+1,car-10,car,dark,dark car parked in row,parked,"[814.0, 460.0, 895.0, 510.0]",0.0
+1,car-11,car,white,white car parked in row,parked,"[819.0, 394.0, 903.0, 447.0]",0.0
+1,car-12,car,dark,dark car parked in row,parked,"[817.0, 334.0, 904.0, 386.0]",0.0
+2,car-13,car,white,White car parked in row,parked,"[26.0, 121.0, 137.0, 185.0]",0.0
+2,van-1,van,white,White van parked in row,parked,"[130.0, 187.0, 248.0, 259.0]",0.0
+2,car-14,car,dark,Dark car parked in row,parked,"[145.0, 131.0, 219.0, 186.0]",0.0
+2,car-15,car,white,White car parked in row,parked,"[41.0, 199.0, 126.0, 261.0]",0.0
+2,car-16,car,white,White car parked in row,parked,"[52.0, 278.0, 137.0, 337.0]",0.0
+2,car-17,car,dark,Dark car parked in row,parked,"[140.0, 277.0, 222.0, 332.0]",0.0
+2,car-18,car,white,White car parked in row,parked,"[370.0, 131.0, 453.0, 186.0]",0.0
+2,car-19,car,dark,Dark car parked in row,parked,"[461.0, 131.0, 549.0, 191.0]",0.0
+3,person-1,person,,person walking in lane,walking,"[549.0, 67.0, 590.0, 127.0]",0.0
+3,car-18,car,white,white car parked in row,parked,"[375.0, 131.0, 452.0, 184.0]",1.5
+3,car-19,car,dark,dark car parked in row,parked,"[461.0, 132.0, 548.0, 192.0]",1.5
+3,car-20,car,white,white car parked in row,parked,"[372.0, 198.0, 459.0, 252.0]",0.0
+3,car-21,car,dark,dark car parked in row,parked,"[460.0, 200.0, 539.0, 255.0]",0.0
+3,car-22,car,white,white car parked in row,parked,"[457.0, 273.0, 539.0, 321.0]",0.0
+4,person-1,person,,Person walking in lane,walking,"[563.0, 103.0, 603.0, 166.0]",1.5
+4,car-23,car,dark,Dark car moving in lane,driving,"[218.0, 788.0, 298.0, 866.0]",0.0
+4,car-18,car,white,White car parked in row,parked,"[375.0, 130.0, 455.0, 183.0]",3.0
+4,car-19,car,dark,Dark car parked in row,parked,"[463.0, 133.0, 545.0, 191.0]",3.0
+4,car-22,car,white,White car parked in row,parked,"[455.0, 272.0, 539.0, 323.0]",1.5
+4,car-24,car,red,Red car parked in row,parked,"[362.0, 328.0, 458.0, 389.0]",0.0
+4,car-25,car,red,Red car parked in row,parked,"[458.0, 330.0, 540.0, 384.0]",0.0
+4,car-20,car,white,White car parked in row,parked,"[461.0, 468.0, 541.0, 519.0]",0.0
+7,car-20,car,white,white car moving in lane,driving,"[617.0, 426.0, 683.0, 524.0]",4.5
+7,person-1,person,,person walking in lane,walking,"[612.0, 213.0, 644.0, 274.0]",6.0
+7,car-23,car,dark,dark car parked in row,parked,"[252.0, 763.0, 331.0, 868.0]",4.5
+7,car-8,car,dark,dark truck parked in row,parked,"[701.0, 587.0, 797.0, 649.0]",9.0
+7,car-24,car,red,red car parked in row,parked,"[368.0, 366.0, 461.0, 391.0]",4.5
+7,car-25,car,red,red car parked in row,parked,null,4.5
+9,person-1,person,,Person walking in lane,walking,"[638.0, 287.0, 676.0, 344.0]",0.0
+9,car-20,car,white,White car driving in lane,driving,"[638.0, 454.0, 691.0, 563.0]",7.5
+9,truck-1,truck,dark,Dark truck parked in row,parked,"[705.0, 588.0, 803.0, 655.0]",0.0
+9,car-9,car,dark,Dark car moving in lane,parked,"[940.0, 460.0, 984.0, 588.0]",12.0
+9,car-24,car,red,Red car parked in row,parked,"[370.0, 363.0, 461.0, 391.0]",7.5
+9,car-25,car,red,Red car parked in row,parked,"[470.0, 328.0, 547.0, 385.0]",7.5
+9,car-1,car,white,White car parked in row,parked,"[219.0, 808.0, 313.0, 929.0]",12.0
+9,car-6,car,dark,Dark car parked in row,parked,"[703.0, 689.0, 786.0, 786.0]",12.0
+10,person-1,person,,person walking in the lane,walking,"[642.0, 318.0, 688.0, 372.0]",1.5
+10,car-20,car,white,white car driving in the lane,driving,"[646.0, 575.0, 688.0, 685.0]",0.0
+10,car-18,car,white,parked white car,parked,"[381.0, 128.0, 461.0, 180.0]",12.0
+10,car-19,car,dark,parked dark car,parked,"[471.0, 133.0, 555.0, 190.0]",12.0
+10,car-14,car,dark,parked dark car,parked,"[379.0, 197.0, 467.0, 252.0]",0.0
+10,car-21,car,dark,parked dark car,parked,"[471.0, 198.0, 549.0, 252.0]",10.5
+10,car-22,car,white,parked white car,parked,"[464.0, 270.0, 548.0, 321.0]",10.5
+10,truck-2,truck,red,parked red truck,parked,"[371.0, 327.0, 466.0, 388.0]",0.0
+10,car-25,car,red,parked red car,parked,"[468.0, 328.0, 549.0, 386.0]",9.0
+10,car-11,car,white,parked white car,parked,"[813.0, 259.0, 898.0, 319.0]",13.5
+11,person-1,person,white,person walking in lane,walking,"[680.0, 321.0, 700.0, 377.0]",3.0
+11,car-2,car,white,white car driving in lane,driving,"[645.0, 753.0, 680.0, 863.0]",15.0
+11,car-1,car,white,white car parked diagonally,parked,"[230.0, 595.0, 321.0, 667.0]",0.0
+11,car-26,car,black,black truck parked in row,parked,"[704.0, 588.0, 807.0, 654.0]",0.0
+11,truck-3,truck,white,white truck parked across spaces,parked,"[411.0, 653.0, 520.0, 725.0]",0.0
+11,van-1,van,white,white van parked in row,parked,"[137.0, 186.0, 256.0, 255.0]",13.5
+12,car-1,car,white,White car moving in the lane,driving,"[241.0, 587.0, 336.0, 672.0]",1.5
+12,person-1,person,,Person walking in the parking lane,walking,"[668.0, 330.0, 706.0, 381.0]",4.5
+12,car-18,car,white,White car parked in row,parked,"[384.0, 126.0, 467.0, 178.0]",15.0
+12,car-27,car,black,Black car parked in row,parked,"[477.0, 130.0, 560.0, 185.0]",0.0
+12,van-1,van,white,White van parked across spaces,parked,"[137.0, 186.0, 259.0, 255.0]",15.0
+12,car-11,car,white,White car parked in row,parked,"[818.0, 257.0, 903.0, 316.0]",16.5
+12,car-28,car,black,Dark car parked in row,parked,"[827.0, 323.0, 915.0, 383.0]",0.0
+12,truck-2,truck,red,Red truck parked in row,parked,"[369.0, 366.0, 467.0, 391.0]",3.0
+12,car-7,car,white,White car parked in row,parked,"[824.0, 591.0, 910.0, 645.0]",16.5
+12,car-26,car,black,Dark truck parked in row,parked,"[696.0, 583.0, 810.0, 650.0]",1.5
+13,truck-3,truck,white,White truck driving in lane,driving,"[260.0, 576.0, 349.0, 674.0]",3.0
+13,car-24,car,red,Red car parked in row,parked,"[375.0, 374.0, 467.0, 386.0]",13.5
+13,car-18,car,white,White car parked in row,parked,"[385.0, 128.0, 467.0, 178.0]",16.5
+13,car-27,car,black,Black car parked in row,parked,"[477.0, 132.0, 558.0, 185.0]",1.5
+13,car-22,car,white,White car parked in row,parked,"[467.0, 268.0, 553.0, 318.0]",15.0
+14,person-2,person,dark,person walking in lane,walking,"[277.0, 174.0, 321.0, 203.0]",0.0
+14,truck-3,truck,white,white pickup truck moving in lane,driving,"[259.0, 587.0, 338.0, 706.0]",7.5
+14,car-24,car,red,red car parked in row,parked,"[368.0, 323.0, 467.0, 381.0]",18.0
+14,car-25,car,red,red car parked in row,parked,"[384.0, 468.0, 461.0, 517.0]",18.0
+14,car-22,car,white,white car parked in row,parked,"[385.0, 383.0, 463.0, 451.0]",19.5
+14,car-20,car,white,white car parked in row,parked,"[471.0, 471.0, 551.0, 516.0]",0.0
+14,car-29,car,red,red car parked in row,parked,"[368.0, 469.0, 460.0, 517.0]",0.0
+14,truck-4,truck,black,black truck parked in row,parked,"[698.0, 587.0, 807.0, 646.0]",0.0
+14,car-1,car,white,white car parked in row,parked,"[60.0, 824.0, 144.0, 866.0]",0.0
+14,car-11,car,white,white car parked in row,parked,"[818.0, 287.0, 903.0, 313.0]",22.5
+14,car-26,car,black,black car parked in row,parked,"[828.0, 828.0, 917.0, 843.0]",0.0
+14,car-13,car,white,white car parked in row,parked,"[68.0, 151.0, 230.0, 185.0]",21.0
+15,truck-3,truck,white,white truck driving,driving,"[258.0, 617.0, 320.0, 752.0]",9.0
+15,person-3,person,,person walking near the center lane,walking,"[611.0, 676.0, 657.0, 705.0]",0.0
+15,car-13,car,white,white car parked,parked,"[31.0, 116.0, 146.0, 178.0]",22.5
+15,car-15,car,white,white van parked,parked,"[137.0, 183.0, 253.0, 252.0]",22.5
+15,truck-2,truck,red,red truck parked,parked,"[365.0, 321.0, 467.0, 385.0]",10.5
+15,car-29,car,red,red car parked,parked,"[377.0, 465.0, 458.0, 519.0]",1.5
+15,truck-5,truck,red,red truck parked,parked,"[364.0, 363.0, 463.0, 521.0]",0.0
+15,car-1,car,white,white car parked,other,null,1.5
+15,car-26,car,black,black car parked,parked,null,1.5
+15,car-18,car,white,white car parked,parked,"[381.0, 151.0, 463.0, 178.0]",22.5
+16,person-2,person,,person walking in lane,walking,"[303.0, 257.0, 342.0, 287.0]",3.0
+16,truck-6,truck,white,white truck parked across spaces,parked,"[134.0, 182.0, 253.0, 252.0]",0.0
+16,truck-2,truck,red,red truck parked in row,parked,"[362.0, 363.0, 461.0, 384.0]",12.0
+16,car-1,car,white,white car parked in row,parked,"[149.0, 698.0, 230.0, 715.0]",3.0
+16,car-20,car,white,white car parked in row,parked,"[468.0, 471.0, 549.0, 513.0]",3.0
+16,truck-3,truck,white,white truck parked in row,parked,"[260.0, 673.0, 305.0, 814.0]",10.5
+16,car-18,car,white,white car parked in row,parked,"[458.0, 267.0, 546.0, 311.0]",24.0
+17,person-2,person,,person walking in lane,walking,"[310.0, 313.0, 338.0, 335.0]",4.5
+17,truck-7,truck,white,white truck parked across spaces,parked,"[29.0, 74.0, 142.0, 178.0]",0.0
+17,truck-6,truck,white,white truck parked across spaces,parked,"[134.0, 181.0, 252.0, 252.0]",1.5
+17,truck-2,truck,red,parked red truck,parked,"[368.0, 363.0, 461.0, 385.0]",13.5
+17,car-18,car,white,white car parked in row,parked,"[377.0, 121.0, 461.0, 175.0]",25.5
+17,car-22,car,white,white car parked in row,parked,"[185.0, 378.0, 458.0, 444.0]",0.0
+17,car-20,car,white,white car parked in row,parked,"[465.0, 463.0, 547.0, 517.0]",4.5
+17,car-16,car,white,white car parked in row,parked,"[57.0, 379.0, 137.0, 443.0]",25.5
+17,car-4,car,white,white car parked in row,parked,"[818.0, 804.0, 910.0, 843.0]",27.0
+17,car-1,car,white,white car parked in row,parked,"[59.0, 816.0, 142.0, 872.0]",4.5

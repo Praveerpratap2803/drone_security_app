@@ -1,0 +1,26 @@
+[
+ {
+  "question": "What objects were in the video?",
+  "filter": {},
+  "answer": "Based on the provided data, the tracked objects in the video included cars, trucks, a van, and people. This is supported by the summary and log rows spanning from frame 1 to frame 17."
+ },
+ {
+  "question": "Show all truck events.",
+  "filter": {
+   "type": "truck"
+  },
+  "answer": "Based on the provided data, multiple truck events occurred in the parking lot, including trucks parked in rows or across spaces and trucks driving or moving in lanes. Specifically, truck-1, truck-2, truck-4, truck-5, truck-6, and truck-7 were logged as parked, while truck-3 was logged as driving or moving. This activity is documented across frames 9 through 17."
+ },
+ {
+  "question": "Did anything need attention, and what should I do?",
+  "filter": {},
+  "answer": "Based on the provided data, there were no alerts or security issues that required attention during the recorded period. Therefore, no specific action needs to be taken beyond standard monitoring. This conclusion relies on data reviewed across all frames, from frame 1 through frame 17."
+ },
+ {
+  "question": "How many people were seen, and what were they doing?",
+  "filter": {
+   "type": "person"
+  },
+  "answer": "Based on the provided data, three individuals (person-1, person-2, and person-3) were seen walking in the parking lot and lane. This activity is documented across frames 3, 4, 7, 9, 10, 11, 12, 14, 15, 16, and 17. The data does not contain any other information regarding their actions."
+ }
+]

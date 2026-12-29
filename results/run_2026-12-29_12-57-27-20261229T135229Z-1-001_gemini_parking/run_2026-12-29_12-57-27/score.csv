@@ -1,0 +1,2 @@
+patrol,clip,expected,alerted,result
+P1,parking_lot_drone_video.mp4,False,False,correctly quiet

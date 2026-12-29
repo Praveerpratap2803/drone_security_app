@@ -1,0 +1,16 @@
+{
+ "models": {
+  "vision": "qwen/qwen3.8-27b"
+ },
+ "frames": 10,
+ "seconds": 13.8,
+ "patrols": [
+  {
+   "id": "P1",
+   "clip": "person_laying_down.mp4",
+   "start": "2026-12-29 09:00",
+   "zone": "running track",
+   "battery": 90
+  }
+ ]
+}

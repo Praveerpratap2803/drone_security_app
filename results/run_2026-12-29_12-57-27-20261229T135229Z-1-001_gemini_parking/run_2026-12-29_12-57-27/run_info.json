@@ -1,0 +1,32 @@
+{
+ "models": {
+  "vision": "gemini-3.5-flash-lite",
+  "summary": "gemini-3.5-flash-lite",
+  "questions": "gemini-3.5-flash-lite"
+ },
+ "patrols": [
+  {
+   "id": "P1",
+   "clip": "parking_lot_drone_video.mp4",
+   "start": "2026-12-29 09:00",
+   "zone": "parking lot",
+   "battery": 95,
+   "expected": false
+  }
+ ],
+ "frames": 17,
+ "seconds": 115.3,
+ "frames_without_valid_answer": 3,
+ "settings": {
+  "loiter_seconds": 15,
+  "visit_gap_sec": 120,
+  "repeat_visits": 2,
+  "low_battery_pct": 25,
+  "alert_cooldown": 300,
+  "open_hour": 6,
+  "close_hour": 22,
+  "max_move": 300,
+  "same_spot": 200
+ },
+ "prompt": "You are the vision system of a security drone. Describe what is visible in this aerial image.\n\nDrone: {time}, over the {zone}, altitude {altitude} m.\nEarlier frames: {recent}\nSeen a moment ago: {known}\n\nRules:\n- Only report what is visible in THIS image. The earlier notes are background and may be out of date.\n- List each person and each moving or notable vehicle separately, most important first, at most 12 objects.\n- If you are unsure about something, leave it out or use \"other\". Do not guess a car's make.\n- \"bbox\" is {box_words} on a 0-1000 grid.\n\ntype must be one of: {types}\nactivity must be one of: {activities}\n\nReply with JSON only:\n{{\"description\": \"one or two factual sentences about the scene and what people are doing\",\n \"objects\": [{{\"type\": \"person\", \"color\": \"\", \"details\": \"person in red jacket\", \"activity\": \"walking\", \"bbox\": [0, 0, 0, 0]}}]}}"
+}
