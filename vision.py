@@ -13,7 +13,7 @@ from agent_core import ACTIVITIES, OBJECT_TYPES, parse_json
 # ---- Which AI model does which job? ----
 # Pick a name from MODELS for each job. They can be the same or different.
 USE = {
-    "vision":    "gemini_best",        # looks at each frame
+    "vision":    "gemini_4",        # looks at each frame
     "summary":   "groq",    # writes the summary
     "questions": "groq",    # answers questions
 }
@@ -23,6 +23,7 @@ GROQ   = "https://api.groq.com/openai/v1"
 MODELS = {
     "gemini":      {"model": "gemini-3.5-flash-lite", "secret": "GEMINI_API_KEY", "effort": "low",  "url": GEMINI, "box_order": "top_first"},
     "gemini_best": {"model": "gemini-3.8-flash",      "secret": "GEMINI_API_KEY", "effort": "low",  "url": GEMINI, "box_order": "top_first"},
+    "gemini_4":    {"model": "gemini-4-hydrogen",     "secret": "GEMINI_API_KEY", "effort": "low",  "url": GEMINI, "box_order": "top_first"},
     "groq":        {"model": "qwen/qwen3.8-27b",      "secret": "GROQ_API_KEY",   "effort": "none", "url": GROQ,   "box_order": "left_first"},
     "groq_small":  {"model": "openai/gpt-oss-20b",    "secret": "GROQ_API_KEY",   "effort": "low",  "url": GROQ,   "box_order": "left_first"},   # text only
 }

@@ -162,6 +162,7 @@ USE = {
 |---|---|---|---|
 | `gemini` | `gemini-3.5-flash-lite` | Yes | `GEMINI_API_KEY` |
 | `gemini_best` | `gemini-3.8-flash` | Yes | `GEMINI_API_KEY` |
+| `gemini_4` | `gemini-4-hydrogen` | Yes | `GEMINI_API_KEY` |
 | `groq` | `qwen/qwen3.8-27b` | Yes | `GROQ_API_KEY` |
 | `groq_small` | `openai/gpt-oss-20b` | No | `GROQ_API_KEY` |
 
