@@ -1,0 +1,16 @@
+{
+ "models": {
+  "vision": "gemini-3.5-flash-lite"
+ },
+ "frames": 9,
+ "seconds": 72.5,
+ "patrols": [
+  {
+   "id": "P1",
+   "clip": "vehicle (1).mp4",
+   "start": "2026-12-29 09:00",
+   "zone": "college",
+   "battery": 90
+  }
+ ]
+}
