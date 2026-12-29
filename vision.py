@@ -13,7 +13,7 @@ from agent_core import ACTIVITIES, OBJECT_TYPES, parse_json
 # ---- Which AI model does which job? ----
 # Pick a name from MODELS for each job. They can be the same or different.
 USE = {
-    "vision":    "gemini_4",        # looks at each frame
+    "vision":    "gemini",        # looks at each frame
     "summary":   "groq",    # writes the summary
     "questions": "groq",    # answers questions
 }
